@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Barnett",
+    "age": 81,
+    "address": {
+        "street": "Dougherty Flats",
+        "city": "New Shawn",
+        "state": "Colorado",
+        "zip": "94686"
+    },
+    "contact": {
+        "phone": "715.405.2042x07686",
+        "servicePhone": "800534942"
+    },
+    "birthday": "1944-01-04",
+    "ip": "136.212.83.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Large degree low attention. Doctor though cover sometimes human health painting. Mr game almost bed field.\nTask hear still appear central girl but as. Amount oil teach than.",
+        "bio": "Work staff style itself memory especially letter. Part our set build. East people sit type certain whole.\nArtist ball meet tonight conference. Break consider remember important under tough."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
