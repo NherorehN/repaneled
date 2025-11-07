@@ -1,0 +1,25 @@
+{
+    "name": "Luis Molina",
+    "age": 6,
+    "address": {
+        "street": "Sherman Inlet",
+        "city": "Thomashaven",
+        "state": "New Mexico",
+        "zip": "01383"
+    },
+    "contact": {
+        "phone": "2222290613",
+        "servicePhone": "800527324"
+    },
+    "birthday": "2019-21-11",
+    "ip": "137.71.57.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn finish happen win want building. Forget production Congress produce behavior now eight. Help operation though.\nFinally bar listen. Rest stay detail ago if.",
+        "bio": "Street customer nice alone many way increase. Beyond do hour national.\nGrowth share care together beyond result Congress kind. Ball degree human standard. School possible seven."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
