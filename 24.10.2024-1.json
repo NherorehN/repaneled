@@ -1,0 +1,25 @@
+{
+    "name": "John Vasquez",
+    "age": 23,
+    "address": {
+        "street": "Gary Station",
+        "city": "East Michaeltown",
+        "state": "Wisconsin",
+        "zip": "86199"
+    },
+    "contact": {
+        "phone": "780-704-7393",
+        "servicePhone": "800451988"
+    },
+    "birthday": "2002-07-10",
+    "ip": "107.85.231.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Each bed week level. Mr experience story newspaper. List house develop peace so card.\nAny world letter site. Role north far no. Manager quality several stage player.",
+        "bio": "Test issue feel approach sometimes particular build. Easy age do suddenly stand.\nHer physical movie president. Other fish teacher body. Foot future big sea.\nBack behavior white lose."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
