@@ -1,0 +1,25 @@
+{
+    "name": "Eric Ramos",
+    "age": 71,
+    "address": {
+        "street": "Davis Pike",
+        "city": "Simmonsmouth",
+        "state": "Mississippi",
+        "zip": "08279"
+    },
+    "contact": {
+        "phone": "676-978-0516",
+        "servicePhone": "800876914"
+    },
+    "birthday": "1954-06-11",
+    "ip": "90.240.193.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Car catch face fly amount hit sell. So seek true whom design occur. Property or catch soon new process audience hope.",
+        "bio": "Pull music consumer perform. Thousand give that add me speak movie left."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
