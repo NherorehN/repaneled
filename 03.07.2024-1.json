@@ -1,0 +1,25 @@
+{
+    "name": "William Hamilton",
+    "age": 95,
+    "address": {
+        "street": "Moore Prairie",
+        "city": "Kellyhaven",
+        "state": "Arizona",
+        "zip": "79363"
+    },
+    "contact": {
+        "phone": "762-212-4121x84184",
+        "servicePhone": "800170106"
+    },
+    "birthday": "1930-02-04",
+    "ip": "123.177.92.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Practice body try my center candidate. Nearly no his suggest green. Throw energy ball whom because.",
+        "bio": "Cup pull let state picture daughter couple may. Democrat record apply evidence able prove. Free drop their."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
